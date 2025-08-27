@@ -1,0 +1,66 @@
+/*
+* seletor de tag = "NOME DA TAG"
+* selector de Id = "#" id=
+* seletor de classe "." class=
+* seletor de Atributo "[atributo='valor']"
+*/
+
+
+.titulo{
+text-align:center;
+color: black;
+
+}
+
+header{
+background-color: aquamarine;
+
+}
+
+
+.navegacao{
+background-color: rgb(184, 201, 195);
+    list-style: none;
+    justify-content: justify ;
+    padding: 100px;
+    margin: 20px;
+    margin-top: 50px;
+    text-decoration:solid ;
+  border-bottom-right-radius: 50px;
+
+}
+.cabeca{
+
+height: 190px;
+background-color: rgb(85, 167, 31);
+text-align: center;
+
+}
+.rodape{
+
+  position: fixed;
+  bottom: 0;
+  background-color: rgb(85, 167, 31);
+  text-align: center;
+  width: 100%;
+  height:30px;
+  
+}
+
+.roboto-fonte{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;}
+
+    h3{
+  font-weight:400;
+    }
+
+    p{
+  font-weight:300;
+ 
+    }
+
